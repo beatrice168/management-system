@@ -1,1 +1,1 @@
-# management-system
+# grocery-store-application
